@@ -9,5 +9,5 @@ If you need a script tailored for a specific target, its exploit can be written 
 Telegram: @onlyfiest
 
 DOWNLOAD LİNK : https://upload.vina-host.com/f5rFK1yAFC/OVHGodPower
-
+https://dosya.co/0fzot767mhvm/OVHGodPower.html
 I’m looking for a spoofed server. Can sellers contact me?
